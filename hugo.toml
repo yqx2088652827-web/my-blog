@@ -1,4 +1,4 @@
-baseURL = 'https://yourusername.github.io/hugo-blog/'
+baseURL = 'https://yqx2088652827-web.github.io/my-blog/'
 languageCode = 'zh-cn'
 title = '杨小轩的博客'
 theme = 'PaperMod'
@@ -27,7 +27,7 @@ pagination.pagerSize = 10
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.com/yourusername"
+    url = "https://github.com/yqx2088652827-web"
 
   [[params.socialIcons]]
     name = "rss"
