@@ -17,7 +17,7 @@ ShowReadingTime: false
 
 ## 联系我
 
-- GitHub：[@yourusername](https://github.com/yourusername)
-- 邮箱：your-email@example.com
+- GitHub：[@yqx2088652827-web](https://github.com/yqx2088652827-web)
+- 邮箱：[yqx2088652827@gmail.com](mailto:yqx2088652827@gmail.com)
 
 欢迎交流！
