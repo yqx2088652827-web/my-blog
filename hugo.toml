@@ -1,0 +1,75 @@
+baseURL = 'https://yourusername.github.io/hugo-blog/'
+languageCode = 'zh-cn'
+title = '杨小轩的博客'
+theme = 'PaperMod'
+
+# 中文内容需要开启，否则字数统计和阅读时长不准
+hasCJKLanguage = true
+enableRobotsTXT = true
+pagination.pagerSize = 10
+
+# 归档页面按年份分组
+[params]
+  defaultTheme = "auto"          # auto / light / dark
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  ShowRssButtonInSectionTermList = true
+  description = "记录技术与生活的个人博客"
+
+  [params.homeInfoParams]
+    Title = "你好，我是杨小轩 👋"
+    Content = "欢迎来到我的博客，这里记录编程、技术探索与生活随想。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/yourusername"
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+# 顶部导航菜单
+[[menu.main]]
+  identifier = "posts"
+  name = "文章"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "标签"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "archives"
+  name = "归档"
+  url = "/archives/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "search"
+  name = "搜索"
+  url = "/search/"
+  weight = 40
+
+[[menu.main]]
+  identifier = "about"
+  name = "关于"
+  url = "/about/"
+  weight = 50
+
+# 搜索功能需要 JSON 输出
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# 代码高亮
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
