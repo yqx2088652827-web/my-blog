@@ -1,4 +1,4 @@
-baseURL = 'https://my-blog.yqx2088652827.workers.dev/'
+baseURL = 'https://yqx2088652827-web.github.io/my-blog/'
 languageCode = 'zh-cn'
 title = '杨小轩的博客'
 theme = 'PaperMod'
